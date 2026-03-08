@@ -1,0 +1,89 @@
+/* Общие стили и фон */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fff5f8 0%, #ffe4ec 100%);
+    color: #4a4a4a;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+header h1 {
+    color: #d81b60;
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Исправленная навигация */
+nav {
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ad1457;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff4081;
+}
+
+/* Галерея */
+.gallery img {
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Карточки */
+.cards {
+    margin: 30px auto;
+    max-width: 400px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px dashed #f06292;
+}
+
+/* Стили кнопки */
+.surprise-btn {
+    background-color: #f06292;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.surprise-btn:hover {
+    background-color: #d81b60;
+    transform: translateY(-3px);
+}
+
+/* Логика сюрприза */
+.surprise {
+    margin-top: 20px;
+    font-size: 24px;
+    color: #d81b60;
+    font-weight: bold;
+    opacity: 0; /* Скрываем текст */
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Показываем сюрприз при наведении на КНОПКУ */
+.surprise-btn:hover + .surprise {
+    opacity: 1;
+}
